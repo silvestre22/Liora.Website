@@ -633,3 +633,8 @@ details.more .gallery { margin-top: 14px; }
 .lp__cards { gap: 0; border-radius: 20px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 24px 48px -32px rgba(40, 20, 0, .45); }
 .lp__cards li { border: 0; border-radius: 0; box-shadow: none; background: none; }
 .lp__cards img { margin-bottom: -1px; }
+
+/* Personalized Wellness Program */
+.wp-points { list-style: none; margin: 1.4rem 0 0; padding: 0; display: flex; flex-direction: column; gap: .7rem; }
+.wp-points li { color: var(--ink-soft); line-height: 1.55; padding-left: 1rem; border-left: 2px solid var(--accent); }
+.wp-points b { color: var(--ink); font-weight: 600; }

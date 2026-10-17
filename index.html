@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@500;700&display=swap">
-<link rel="stylesheet" href="assets/styles.css?v=20261007">
+<link rel="stylesheet" href="assets/styles.css?v=20261017">
 </head>
 <body>
 <!--BODY-START-->
@@ -40,7 +40,13 @@
     <a class="brand" href="#home" aria-label="LIORA Life Science home"><img class="logo logo--light" src="assets/img/logo.png" alt="LIORA · Shine Strong, Live Well" width="700" height="283"><img class="logo logo--dark" src="assets/img/logo-white.png" alt="LIORA · Shine Strong, Live Well" width="700" height="284"></a>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="#about"><span lang="en">About</span><span lang="zh">关于我们</span></a>
-      <a href="#treatments"><span lang="en">Treatments</span><span lang="zh">疗程</span></a>
+      <div class="nav-group">
+        <a href="#treatments" class="nav-group__top" aria-haspopup="true"><span lang="en">Treatments</span><span lang="zh">疗程</span><svg class="caret" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="subnav" role="menu">
+          <a role="menuitem" href="#treatments"><span lang="en">All treatments</span><span lang="zh">全部疗程</span></a>
+          <a role="menuitem" href="#wellness-program"><span lang="en">Personalized Wellness Program</span><span lang="zh">个性化健康计划</span></a>
+        </div>
+      </div>
       <div class="nav-group">
         <a href="#livra" class="nav-group__top" aria-haspopup="true">LIVRA<svg class="caret" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="subnav" role="menu">
@@ -553,6 +559,50 @@
       <div class="btn-row"><a class="btn" href="https://app.liora.com.my/register" target="_blank" rel="noopener"><span lang="en">Create your account</span><span lang="zh">立即注册</span> ↗</a><a class="btn btn--ghost" href="#join"><span lang="en">How joining works</span><span lang="zh">了解加入流程</span></a></div>
     </div>
   </section>
+</section>
+
+<!-- =================================================== PERSONALIZED WELLNESS PROGRAM -->
+<section class="view" id="wellness-program">
+  <div class="wrap lp">
+    <aside class="lp__info">
+      <p class="crumbs"><a href="#treatments"><span lang="en">Treatments</span><span lang="zh">疗程</span></a> <span aria-hidden="true">/</span> <span lang="en">Personalized Wellness Program</span><span lang="zh">个性化健康计划</span></p>
+      <p class="eyebrow" style="margin-top:1.2rem"><span lang="en">New · Genetic &amp; Wellness Intelligence</span><span lang="zh">全新 · 基因与健康智能</span></p>
+      <h1><span lang="en">Personalized Wellness Program</span><span lang="zh">个性化健康计划</span></h1>
+      <p class="lede"><span lang="en">Your body holds a story. Your DNA reveals the blueprint. LIORA Genetic &amp; Wellness Intelligence combines a DNA-based health assessment with a wellness assessment, so your nutrition, lifestyle and prevention plan can be built around you.</span><span lang="zh">您的身体藏着故事，您的 DNA 揭示蓝图。LIORA 基因与健康智能结合 DNA 健康评估与健康状况评估，让营养、生活方式与预防计划都围绕您量身打造。</span></p>
+      <ul class="lcard__tags"><li><span lang="en">Predict</span><span lang="zh">预测</span></li><li><span lang="en">Personalise</span><span lang="zh">个性化</span></li><li><span lang="en">Prevent</span><span lang="zh">预防</span></li></ul>
+      <ul class="wp-points">
+        <li><span lang="en"><b>Genetic Intelligence</b> · eight core health dimensions, from brain health and nutrition to gut, liver, kidney and immunity</span><span lang="zh"><b>基因智能</b> · 八大核心健康维度，涵盖脑部健康、饮食营养、肠道、肝胆、肾脏与免疫</span></li>
+        <li><span lang="en"><b>Wellness Intelligence</b> · looks beyond genetics at skin, bone, heart and inflammation</span><span lang="zh"><b>健康智能</b> · 超越基因，关注肌肤、骨骼、心血管与炎症</span></li>
+        <li><span lang="en"><b>Longevity &amp; Performance</b> · fitness and recovery, sexual and reproductive wellness, healthy ageing</span><span lang="zh"><b>长寿与表现</b> · 运动与恢复、性健康与生育健康、健康老化</span></li>
+        <li><span lang="en"><b>Your report</b> · a clear, structured summary with personalised recommendations</span><span lang="zh"><b>您的报告</b> · 清晰有条理的总结与个性化建议</span></li>
+      </ul>
+      <div class="lp__cta">
+        <a class="btn btn--wa" href="https://wa.me/60174073963?text=Hi%20LIORA%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Personalized%20Wellness%20Program" target="_blank" rel="noopener"><span lang="en">Enquire on WhatsApp</span><span lang="zh">WhatsApp 咨询</span></a>
+        <a class="btn btn--ghost" href="#join"><span lang="en">Get the Liora app</span><span lang="zh">下载 Liora App</span></a>
+      </div>
+      <p class="muted" style="font-size:.85rem"><span lang="en">Insights are for wellness planning and are not a medical diagnosis.</span><span lang="zh">评估结果仅供健康规划参考，并非医疗诊断。</span></p>
+      <nav class="lp__more" aria-label="More">
+        <a href="#treatments">← <span lang="en">All treatments</span><span lang="zh">全部疗程</span></a>
+      </nav>
+    </aside>
+    <ol class="lp__cards" aria-label="Personalized Wellness Program guide">
+      <li><img loading="eager" src="assets/img/wellness-program/slide-01.jpg" width="900" height="1600" alt="Personalized Wellness Program, slide 1 of 15" data-alt-en="Personalized Wellness Program, slide 1 of 15" data-alt-zh="个性化健康计划，第 1 张，共 15 张"></li>
+      <li><img loading="lazy" src="assets/img/wellness-program/slide-02.jpg" width="900" height="1600" alt="Personalized Wellness Program, slide 2 of 15" data-alt-en="Personalized Wellness Program, slide 2 of 15" data-alt-zh="个性化健康计划，第 2 张，共 15 张"></li>
+      <li><img loading="lazy" src="assets/img/wellness-program/slide-03.jpg" width="900" height="1600" alt="Personalized Wellness Program, slide 3 of 15" data-alt-en="Personalized Wellness Program, slide 3 of 15" data-alt-zh="个性化健康计划，第 3 张，共 15 张"></li>
+      <li><img loading="lazy" src="assets/img/wellness-program/slide-04.jpg" width="900" height="1600" alt="Personalized Wellness Program, slide 4 of 15" data-alt-en="Personalized Wellness Program, slide 4 of 15" data-alt-zh="个性化健康计划，第 4 张，共 15 张"></li>
+      <li><img loading="lazy" src="assets/img/wellness-program/slide-05.jpg" width="900" height="1600" alt="Personalized Wellness Program, slide 5 of 15" data-alt-en="Personalized Wellness Program, slide 5 of 15" data-alt-zh="个性化健康计划，第 5 张，共 15 张"></li>
+      <li><img loading="lazy" src="assets/img/wellness-program/slide-06.jpg" width="900" height="1600" alt="Personalized Wellness Program, slide 6 of 15" data-alt-en="Personalized Wellness Program, slide 6 of 15" data-alt-zh="个性化健康计划，第 6 张，共 15 张"></li>
+      <li><img loading="lazy" src="assets/img/wellness-program/slide-07.jpg" width="900" height="1600" alt="Personalized Wellness Program, slide 7 of 15" data-alt-en="Personalized Wellness Program, slide 7 of 15" data-alt-zh="个性化健康计划，第 7 张，共 15 张"></li>
+      <li><img loading="lazy" src="assets/img/wellness-program/slide-08.jpg" width="900" height="1600" alt="Personalized Wellness Program, slide 8 of 15" data-alt-en="Personalized Wellness Program, slide 8 of 15" data-alt-zh="个性化健康计划，第 8 张，共 15 张"></li>
+      <li><img loading="lazy" src="assets/img/wellness-program/slide-09.jpg" width="900" height="1600" alt="Personalized Wellness Program, slide 9 of 15" data-alt-en="Personalized Wellness Program, slide 9 of 15" data-alt-zh="个性化健康计划，第 9 张，共 15 张"></li>
+      <li><img loading="lazy" src="assets/img/wellness-program/slide-10.jpg" width="900" height="1600" alt="Personalized Wellness Program, slide 10 of 15" data-alt-en="Personalized Wellness Program, slide 10 of 15" data-alt-zh="个性化健康计划，第 10 张，共 15 张"></li>
+      <li><img loading="lazy" src="assets/img/wellness-program/slide-11.jpg" width="900" height="1600" alt="Personalized Wellness Program, slide 11 of 15" data-alt-en="Personalized Wellness Program, slide 11 of 15" data-alt-zh="个性化健康计划，第 11 张，共 15 张"></li>
+      <li><img loading="lazy" src="assets/img/wellness-program/slide-12.jpg" width="900" height="1600" alt="Personalized Wellness Program, slide 12 of 15" data-alt-en="Personalized Wellness Program, slide 12 of 15" data-alt-zh="个性化健康计划，第 12 张，共 15 张"></li>
+      <li><img loading="lazy" src="assets/img/wellness-program/slide-13.jpg" width="900" height="1600" alt="Personalized Wellness Program, slide 13 of 15" data-alt-en="Personalized Wellness Program, slide 13 of 15" data-alt-zh="个性化健康计划，第 13 张，共 15 张"></li>
+      <li><img loading="lazy" src="assets/img/wellness-program/slide-14.jpg" width="900" height="1600" alt="Personalized Wellness Program, slide 14 of 15" data-alt-en="Personalized Wellness Program, slide 14 of 15" data-alt-zh="个性化健康计划，第 14 张，共 15 张"></li>
+      <li><img loading="lazy" src="assets/img/wellness-program/slide-15.jpg" width="900" height="1600" alt="Personalized Wellness Program, slide 15 of 15" data-alt-en="Personalized Wellness Program, slide 15 of 15" data-alt-zh="个性化健康计划，第 15 张，共 15 张"></li>
+    </ol>
+  </div>
 </section>
 
 <!-- =================================================== LIVRA -->
@@ -1249,7 +1299,7 @@
 
 <div class="joinbar"><span lang="en">New to Liora? Join and get the app.</span><span lang="zh">首次来到 LIORA？注册并下载 App。</span><a class="btn btn--sm" href="#join"><span lang="en">Join</span><span lang="zh">加入</span></a></div>
 
-<script src="assets/app.js?v=20261007"></script>
+<script src="assets/app.js?v=20261017"></script>
 <!--BODY-END-->
 </body>
 </html>
