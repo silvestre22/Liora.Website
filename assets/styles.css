@@ -638,3 +638,14 @@ details.more .gallery { margin-top: 14px; }
 .wp-points { list-style: none; margin: 1.4rem 0 0; padding: 0; display: flex; flex-direction: column; gap: .7rem; }
 .wp-points li { color: var(--ink-soft); line-height: 1.55; padding-left: 1rem; border-left: 2px solid var(--accent); }
 .wp-points b { color: var(--ink); font-weight: 600; }
+
+/* keep desktop nav on one line */
+@media (min-width: 1021px) { .nav a { white-space: nowrap; } }
+@media (min-width: 1021px) and (max-width: 1240px) {
+  .nav a { padding: 0.5em 0.5em; font-size: 0.88rem; }
+  .site-header .btn, .header-actions .btn { white-space: nowrap; }
+}
+@media (min-width: 1021px) and (max-width: 1100px) {
+  .nav { gap: 0; }
+  .nav a { padding: 0.5em 0.4em; font-size: 0.84rem; }
+}
